@@ -1,0 +1,122 @@
+body { 
+  min-height: 100px; 
+  background-image: url('img/fundo.png'); 
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  overflow-x: hidden; 
+}
+
+.pagina-album {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  min-width: 100vw;
+}
+
+.coluna-esquerda {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.cabecalho-titulo .texto-brasil {
+  font-family: 'Gasoek One', sans-serif;
+  font-weight: 800 ;
+  font-size: 100px;
+  color: #009c3b;
+  line-height: 1;
+  display: block;
+}
+
+.cabecalho-titulo .texto-frontend {
+  font-family: 'Gasoek One', sans-serif;
+  font-weight: 700;
+  font-size: 70px;
+  color: #ffdf00;
+  white-space: nowrap;
+}
+
+.logo-html5 {
+  width: 160px;
+}
+
+.tecnico {
+  font-family: 'Gasoek One', sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+  letter-spacing: 5px;
+  color: #002776;
+  margin-left: 350px;
+}
+
+.imagem-tecnico {
+  margin-top: 20px;
+  width: 100%;
+  height: 500px;
+  border-radius: 40px;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  margin-left: 289px;
+  border: 3px solid #000000;
+  box-shadow: 7px 7px 0 rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.imagem-tecnico:hover {
+  transform: scale(1.04) translateY(-6px);
+  box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+.botao-voltar {
+  display: block;
+  background: #ffffff;
+  color: #002776;
+  font-family: 'Gasoek One', sans-serif;     
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  padding: 10px 0;
+  border-radius: 50px;
+  border: 3px solid #002776;
+  text-decoration: none;
+  text-align: center;
+  box-shadow: 3px 3px 0 rgba(0,0,0,.2);
+  transition: transform .15s, box-shadow .15s;
+  margin-top: 50px
+}
+
+.botao-voltar:hover {
+  transform: translate(-2px,-2px);
+  box-shadow: 5px 5px 0 rgba(0,0,0,.25);
+}
+
+.todas-as-figurinhas {
+  display: grid;
+  grid-template-columns: repeat(4, 180px);
+  gap: 10px;
+  margin-left: 380px;
+}
+
+.figurinha {
+  width: 180px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 3px 4px 8px rgba(0,0,0,.4);
+  display: block;
+  transition: transform .15s, box-shadow .15s;
+}
+
+.figurinha:hover {
+  transform: translate(-3px,-4px) rotate(-1deg);
+  box-shadow: 6px 8px 0 rgba(0,0,0,.45);
+  position: relative;
+  z-index: 10;
+}
